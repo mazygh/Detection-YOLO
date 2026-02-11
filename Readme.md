@@ -46,6 +46,7 @@ A real-time object detection application using **YOLO (You Only Look Once)** to 
 - PyTorch installed (`pip install torch`)
 - OpenCV (`pip install opencv-python`)
 - YOLOv8 package (`pip install ultralytics`)
+- YOLOv11 package (`pip install yolov11`)
 
 ### Steps
 
